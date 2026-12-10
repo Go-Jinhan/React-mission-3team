@@ -1,11 +1,11 @@
 # 3팀 자기소개 페이지
 
-![React](https://img.shields.io/badge/React-18.3.1-61DAFB?logo=react&logoColor=white)
-![React Router](https://img.shields.io/badge/React_Router-6.27-CA4245?logo=reactrouter&logoColor=white)
-![Create React App](https://img.shields.io/badge/Create_React_App-5.0.1-09D3AC?logo=createreactapp&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?logo=javascript&logoColor=black)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
-![Team](https://img.shields.io/badge/Team-6명-blue)
+![React](https://img.shields.io/badge/React-18.3.1-61DAFB?logo=react&logoColor=white&labelColor=61DAFB)
+![React Router](https://img.shields.io/badge/React_Router-6.27-CA4245?logo=reactrouter&logoColor=white&labelColor=CA4245)
+![Create React App](https://img.shields.io/badge/Create_React_App-5.0.1-09D3AC?logo=createreactapp&logoColor=white&labelColor=09D3AC)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?logo=javascript&logoColor=black&labelColor=F7DF1E)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white&labelColor=1572B6)
+![Team](https://img.shields.io/badge/Team-6명-blue?labelColor=2563EB)
 
 > 코드잇 풀스택 3기 · React 팀 협업 과제
 > 팀원 각자의 소개 페이지를 React Router로 연결한 팀 자기소개 웹 사이트입니다.
